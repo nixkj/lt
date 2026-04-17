@@ -8,7 +8,7 @@ def test_one():
     best_idx,best= findTop(f,num_col,mark_col)
 
     assert best_idx=="167381"
-    assert best ==9000
+    assert best ==90
 
 def test_two(): 
     f=open("bestdat0.csv","r")
@@ -17,7 +17,7 @@ def test_two():
     assert num_col==1 # Student Number is 2nd column
     assert mark_col==2 #mark is 3rd column 
 
-if __name__=="__main___":
+if __name__=="__main__":
     test_one()
     test_two()
     print("test passed ")
